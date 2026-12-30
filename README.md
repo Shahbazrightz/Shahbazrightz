@@ -11,7 +11,7 @@ I lead and build websites, web applications, online stores and business systems,
 
 ## Selected Work
 
-The code belongs to the clients and stays private. Each case study shows the problem, what I built and the decisions behind it.
+The code of client work stays private. Each case study shows the problem, what I built and the decisions behind it.
 
 <table>
   <tr>
@@ -32,16 +32,16 @@ More than 50 live websites and stores are on [my portfolio](https://shahbaz.aive
 
 ## What I Work With
 
-| | |
-| --- | --- |
-| **Leadership** | **Technical Leadership**, **Software Architecture**, Code Review, Delivery Planning |
-| **Frontend** | **React**, **Next.js**, **TypeScript**, JavaScript, Tailwind CSS, HTML5, CSS3 |
-| **Backend** | **Laravel**, **PHP**, **Node.js**, Express.js, NestJS, Python, FastAPI, REST APIs |
-| **Databases** | **MySQL**, PostgreSQL, Supabase, MongoDB, Redis |
-| **Cloud and Tools** | **Microsoft Azure**, Amazon Web Services, Linux, Git, Claude Code |
-| **Ecommerce and CMS** | **Shopify**, **WordPress**, WooCommerce, Magento |
-| **Design and 3D** | **UI/UX**, **Figma**, Three.js, WebGL, GSAP |
-| **Growth** | **SEO**, **Web Performance**, Structured Data, Landing Pages |
+<table width="100%">
+  <tr><td width="22%"><b>Leadership</b></td><td width="78%"><b>Technical Leadership</b>, <b>Software Architecture</b>, Code Review, Delivery Planning</td></tr>
+  <tr><td width="22%"><b>Frontend</b></td><td width="78%"><b>React</b>, <b>Next.js</b>, <b>TypeScript</b>, JavaScript, Tailwind CSS, HTML5, CSS3</td></tr>
+  <tr><td width="22%"><b>Backend</b></td><td width="78%"><b>Laravel</b>, <b>PHP</b>, <b>Node.js</b>, Express.js, NestJS, Python, FastAPI, REST APIs</td></tr>
+  <tr><td width="22%"><b>Databases</b></td><td width="78%"><b>MySQL</b>, PostgreSQL, Supabase, MongoDB, Redis</td></tr>
+  <tr><td width="22%"><b>Cloud and Tools</b></td><td width="78%"><b>Microsoft Azure</b>, Amazon Web Services, Linux, Git, Claude Code</td></tr>
+  <tr><td width="22%"><b>Ecommerce and CMS</b></td><td width="78%"><b>Shopify</b>, <b>WordPress</b>, WooCommerce, Magento</td></tr>
+  <tr><td width="22%"><b>Design and 3D</b></td><td width="78%"><b>UI/UX</b>, <b>Figma</b>, Three.js, WebGL, GSAP</td></tr>
+  <tr><td width="22%"><b>Growth</b></td><td width="78%"><b>SEO</b>, <b>Web Performance</b>, Structured Data, Landing Pages</td></tr>
+</table>
 
 ## How I Work
 
